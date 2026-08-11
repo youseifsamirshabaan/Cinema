@@ -1,0 +1,50 @@
+export const movies = [
+    {
+        id: 'm1',
+        title: 'Neon Sky: Afterglow',
+        poster: '',
+        backdrop: '',
+        description: 'An immersive futuristic action thriller with a heroic fight for freedom.',
+        genre: 'Action',
+        duration: '2h 15m',
+        rating: 8.9,
+        language: 'English',
+        releaseDate: '2026-08-18',
+        ageRating: 'PG-13',
+        director: 'Lana Mendez',
+        cast: ['Ava Cole', 'Jonas Reed', 'Mila Tran'],
+        status: 'Now Showing'
+    },
+    {
+        id: 'm2',
+        title: 'Galaxy Chase',
+        poster: '',
+        backdrop: '',
+        description: 'A high-speed interstellar pursuit across vivid new worlds.',
+        genre: 'Sci-Fi',
+        duration: '2h 05m',
+        rating: 8.4,
+        language: 'English',
+        releaseDate: '2026-08-12',
+        ageRating: 'PG-13',
+        director: 'Roger Niles',
+        cast: ['Mia Santos', 'Blake Hill'],
+        status: 'Now Showing'
+    },
+    {
+        id: 'm3',
+        title: 'Solar Hunters',
+        poster: '',
+        backdrop: '',
+        description: 'A daring quest to save the solar system from an ancient threat.',
+        genre: 'Adventure',
+        duration: '2h 30m',
+        rating: 8.7,
+        language: 'English',
+        releaseDate: '2026-09-05',
+        ageRating: 'PG-13',
+        director: 'Dana Park',
+        cast: ['Riley Knox', 'Ethan Moore'],
+        status: 'Coming Soon'
+    }
+];

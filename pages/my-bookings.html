@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineBook | My Bookings</title>
+    <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+    <div class="page-shell">
+        <header class="app-header">
+            <div class="brand">CineBook</div>
+            <nav class="main-nav">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="movies.html" class="nav-link">Movies</a>
+                <a href="cinemas.html" class="nav-link">Cinemas</a>
+                <a href="login.html" class="nav-link">Login</a>
+            </nav>
+            <div class="header-actions">
+                <a href="register.html" class="btn btn-primary">Join</a>
+            </div>
+        </header>
+
+        <main class="bookings-page">
+            <section class="section-block">
+                <div class="section-heading">
+                    <div>
+                        <h2>My bookings</h2>
+                        <p>Track upcoming shows and review past cinema experiences.</p>
+                    </div>
+                </div>
+                <div id="booking-list" class="booking-list"></div>
+            </section>
+        </main>
+    </div>
+    <div class="toast-container" id="toast-container"></div>
+    <script type="module" src="../js/booking.js"></script>
+</body>
+</html>

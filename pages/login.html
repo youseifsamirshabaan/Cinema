@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineBook | Login</title>
+    <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+    <div class="page-shell auth-page">
+        <main class="auth-card">
+            <div class="auth-copy">
+                <span class="eyebrow">Welcome back</span>
+                <h1>Login to CineBook</h1>
+                <p>Use demo credentials to explore the full platform.</p>
+                <div class="demo-credentials">
+                    <p><strong>User:</strong> user@cinebook.com / user123</p>
+                    <p><strong>Admin:</strong> admin@cinebook.com / admin123</p>
+                </div>
+            </div>
+            <form id="login-form" class="form-panel">
+                <label>Email</label>
+                <input type="email" id="login-email" required class="input-field" placeholder="you@example.com" />
+                <label>Password</label>
+                <input type="password" id="login-password" required class="input-field" placeholder="••••••••" />
+                <button type="submit" class="btn btn-primary">Login</button>
+                <a href="forgot-password.html" class="link-button">Forgot password?</a>
+            </form>
+            <p class="form-footer">New to CineBook? <a href="register.html">Create an account</a></p>
+        </main>
+    </div>
+    <div class="toast-container" id="toast-container"></div>
+    <script type="module" src="../js/auth.js"></script>
+</body>
+</html>

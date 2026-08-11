@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineBook | Movies</title>
+    <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+    <div class="page-shell">
+        <header class="app-header">
+            <div class="brand">CineBook</div>
+            <nav class="main-nav">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="movies.html" class="nav-link active">Movies</a>
+                <a href="cinemas.html" class="nav-link">Cinemas</a>
+                <a href="login.html" class="nav-link">Login</a>
+            </nav>
+            <div class="header-actions">
+                <a href="register.html" class="btn btn-primary">Join</a>
+            </div>
+        </header>
+
+        <main class="movies-page">
+            <section class="section-block">
+                <div class="section-heading">
+                    <div>
+                        <h2>Movie Catalog</h2>
+                        <p>Browse current and upcoming titles with filters and search.</p>
+                    </div>
+                </div>
+                <div class="filter-panel">
+                    <input type="search" id="movie-search" class="input-field" placeholder="Search movies, genres, cast, director..." />
+                    <div class="filter-grid">
+                        <select id="genre-filter" class="input-field">
+                            <option value="">All Genres</option>
+                            <option value="Action">Action</option>
+                            <option value="Adventure">Adventure</option>
+                            <option value="Drama">Drama</option>
+                            <option value="Sci-Fi">Sci-Fi</option>
+                        </select>
+                        <select id="language-filter" class="input-field">
+                            <option value="">All Languages</option>
+                            <option value="English">English</option>
+                            <option value="Spanish">Spanish</option>
+                            <option value="French">French</option>
+                        </select>
+                        <select id="status-filter" class="input-field">
+                            <option value="">Any Status</option>
+                            <option value="Now Showing">Now Showing</option>
+                            <option value="Coming Soon">Coming Soon</option>
+                        </select>
+                        <select id="sort-filter" class="input-field">
+                            <option value="rating">Sort by Rating</option>
+                            <option value="releaseDate">Sort by Release Date</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="movie-grid" class="movie-grid"></div>
+                <div class="load-more-panel">
+                    <button class="btn btn-secondary" id="load-more-movies">Load More</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    <div class="toast-container" id="toast-container"></div>
+    <script type="module" src="../js/movies.js"></script>
+</body>
+</html>

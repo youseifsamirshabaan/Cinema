@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineBook | Movie Details</title>
+    <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+    <div class="page-shell">
+        <header class="app-header">
+            <div class="brand">CineBook</div>
+            <nav class="main-nav">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="movies.html" class="nav-link">Movies</a>
+                <a href="cinemas.html" class="nav-link">Cinemas</a>
+                <a href="login.html" class="nav-link">Login</a>
+            </nav>
+            <div class="header-actions">
+                <a href="register.html" class="btn btn-primary">Join</a>
+            </div>
+        </header>
+
+        <main class="movie-details-page">
+            <section class="detail-hero">
+                <div class="detail-backdrop placeholder-backdrop"></div>
+                <div class="detail-info">
+                    <div class="detail-poster placeholder-poster"></div>
+                    <div class="detail-summary">
+                        <span class="badge">Now Showing</span>
+                        <h1>Neon Sky: Afterglow</h1>
+                        <div class="detail-tags">
+                            <span>PG-13</span>
+                            <span>2h 15m</span>
+                            <span>English</span>
+                        </div>
+                        <p>An immersive futuristic action thriller with a heroic fight for freedom.</p>
+                        <div class="detail-actions">
+                            <a href="seat-selection.html" class="btn btn-primary">Select Seats</a>
+                            <a href="movies.html" class="btn btn-ghost">Back to Catalog</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-block showtime-stepper">
+                <h2>Choose showtime</h2>
+                <div class="step-card">
+                    <label>Movie</label>
+                    <p>Neon Sky: Afterglow</p>
+                </div>
+                <div class="step-card">
+                    <label>Cinema</label>
+                    <p>Galaxy Cinema Center</p>
+                </div>
+                <div class="step-card">
+                    <label>Date</label>
+                    <p>Today, 18 Aug</p>
+                </div>
+                <div class="step-card">
+                    <label>Showtime</label>
+                    <p>08:30 PM</p>
+                </div>
+            </section>
+        </main>
+    </div>
+    <div class="toast-container" id="toast-container"></div>
+    <script type="module" src="../js/movie-details.js"></script>
+</body>
+</html>

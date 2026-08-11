@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineBook | Cinema Booking & Management</title>
+    <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+    <div class="page-shell">
+        <header class="app-header">
+            <div class="brand">CineBook</div>
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="pages/movies.html" class="nav-link">Movies</a>
+                <a href="pages/cinemas.html" class="nav-link">Cinemas</a>
+                <a href="pages/login.html" class="nav-link">Login</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-secondary" id="open-search">Search</button>
+                <a href="pages/register.html" class="btn btn-primary">Join</a>
+            </div>
+        </header>
+
+        <main class="home-page">
+            <section class="hero-panel">
+                <div class="hero-copy">
+                    <span class="eyebrow">Featured Premiere</span>
+                    <h1>Experience the magic of modern cinema.</h1>
+                    <p>Discover upcoming blockbusters, choose your favorite theater, and book premium seats with CineBook.</p>
+                    <div class="hero-actions">
+                        <a href="pages/movie-details.html" class="btn btn-primary">Book Now</a>
+                        <a href="pages/movies.html" class="btn btn-ghost">View Details</a>
+                    </div>
+                    <div class="hero-meta-grid">
+                        <div class="meta-card">
+                            <span class="meta-label">Rating</span>
+                            <strong>8.9 / 10</strong>
+                        </div>
+                        <div class="meta-card">
+                            <span class="meta-label">Duration</span>
+                            <strong>2h 15m</strong>
+                        </div>
+                        <div class="meta-card">
+                            <span class="meta-label">Genre</span>
+                            <strong>Action · Adventure</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="movie-card movie-card-large">
+                        <div class="movie-poster placeholder-poster"></div>
+                        <div class="movie-info">
+                            <span class="badge">Now Showing</span>
+                            <h2>Neon Sky: Afterglow</h2>
+                            <p>Thrilling action with an immersive cinematic experience.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-block">
+                <div class="section-heading">
+                    <div>
+                        <h2>Now Showing</h2>
+                        <p>Latest movies playing at top cinemas near you.</p>
+                    </div>
+                    <a href="pages/movies.html" class="section-link">View all</a>
+                </div>
+                <div class="movie-slider" id="now-showing-slider">
+                    <div class="movie-card small">
+                        <div class="movie-poster placeholder-poster"></div>
+                        <div class="movie-body">
+                            <h3>Galaxy Chase</h3>
+                            <p>Sci-fi</p>
+                        </div>
+                    </div>
+                    <div class="movie-card small">
+                        <div class="movie-poster placeholder-poster"></div>
+                        <div class="movie-body">
+                            <h3>Midnight Echo</h3>
+                            <p>Thriller</p>
+                        </div>
+                    </div>
+                    <div class="movie-card small">
+                        <div class="movie-poster placeholder-poster"></div>
+                        <div class="movie-body">
+                            <h3>City of Dreams</h3>
+                            <p>Drama</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-block">
+                <div class="section-heading">
+                    <div>
+                        <h2>Coming Soon</h2>
+                        <p>Reserve your seats for upcoming releases.</p>
+                    </div>
+                    <a href="pages/movies.html" class="section-link">Browse releases</a>
+                </div>
+                <div class="movie-slider" id="coming-soon-slider">
+                    <div class="movie-card small">
+                        <div class="movie-poster placeholder-poster"></div>
+                        <div class="movie-body">
+                            <h3>Solar Hunters</h3>
+                            <p>Adventure</p>
+                        </div>
+                    </div>
+                    <div class="movie-card small">
+                        <div class="movie-poster placeholder-poster"></div>
+                        <div class="movie-body">
+                            <h3>After Midnight</h3>
+                            <p>Horror</p>
+                        </div>
+                    </div>
+                    <div class="movie-card small">
+                        <div class="movie-poster placeholder-poster"></div>
+                        <div class="movie-body">
+                            <h3>Jazz City</h3>
+                            <p>Music</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-block feature-grid">
+                <div class="feature-card">
+                    <h3>Nearby Cinemas</h3>
+                    <p>Find premium screens and local cinemas with easy booking.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Top Rated</h3>
+                    <p>See the highest rated movies from critics and audiences.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Special Offers</h3>
+                    <p>Get access to seasonal deals and ticket bundles.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="toast-container" id="toast-container"></div>
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineBook | Cinemas</title>
+    <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+    <div class="page-shell">
+        <header class="app-header">
+            <div class="brand">CineBook</div>
+            <nav class="main-nav">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="movies.html" class="nav-link">Movies</a>
+                <a href="cinemas.html" class="nav-link active">Cinemas</a>
+                <a href="login.html" class="nav-link">Login</a>
+            </nav>
+            <div class="header-actions">
+                <a href="register.html" class="btn btn-primary">Join</a>
+            </div>
+        </header>
+
+        <main class="cinemas-page">
+            <section class="section-block">
+                <div class="section-heading">
+                    <div>
+                        <h2>Nearby Cinemas</h2>
+                        <p>Choose a top-rated cinema with premium screens and facilities.</p>
+                    </div>
+                </div>
+                <div id="cinema-list" class="cinema-list">
+                    <div class="cinema-card">
+                        <div class="cinema-card-body">
+                            <h3>Galaxy Cinema Center</h3>
+                            <p>Downtown Avenue, City Center</p>
+                            <div class="cinema-tags">
+                                <span>6 Screens</span>
+                                <span>Dolby Atmos</span>
+                                <span>VIP Seating</span>
+                            </div>
+                        </div>
+                        <a href="movie-details.html" class="btn btn-ghost">View films</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <div class="toast-container" id="toast-container"></div>
+    <script type="module" src="../js/cinemas.js"></script>
+</body>
+</html>

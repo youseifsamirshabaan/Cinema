@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineBook | Register</title>
+    <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+    <div class="page-shell auth-page">
+        <main class="auth-card">
+            <div class="auth-copy">
+                <span class="eyebrow">Join CineBook</span>
+                <h1>Create your account</h1>
+                <p>Register to save bookings, manage favorites, and checkout faster.</p>
+            </div>
+            <form id="register-form" class="form-panel">
+                <label>Full name</label>
+                <input type="text" id="register-name" required class="input-field" placeholder="Your full name" />
+                <label>Email</label>
+                <input type="email" id="register-email" required class="input-field" placeholder="you@example.com" />
+                <label>Password</label>
+                <input type="password" id="register-password" required class="input-field" placeholder="Create a password" />
+                <button type="submit" class="btn btn-primary">Register</button>
+            </form>
+            <p class="form-footer">Already have an account? <a href="login.html">Login</a></p>
+        </main>
+    </div>
+    <div class="toast-container" id="toast-container"></div>
+    <script type="module" src="../js/auth.js"></script>
+</body>
+</html>

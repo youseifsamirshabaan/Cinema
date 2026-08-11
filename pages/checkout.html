@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineBook | Checkout</title>
+    <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+    <div class="page-shell">
+        <header class="app-header">
+            <div class="brand">CineBook</div>
+            <nav class="main-nav">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="movies.html" class="nav-link">Movies</a>
+                <a href="cinemas.html" class="nav-link">Cinemas</a>
+                <a href="login.html" class="nav-link">Login</a>
+            </nav>
+            <div class="header-actions">
+                <a href="register.html" class="btn btn-primary">Join</a>
+            </div>
+        </header>
+
+        <main class="checkout-page">
+            <section class="section-block checkout-layout">
+                <div class="checkout-details">
+                    <div class="section-heading">
+                        <div>
+                            <h2>Payment details</h2>
+                            <p>Complete your booking with a simulated payment experience.</p>
+                        </div>
+                    </div>
+                    <div class="payment-panel">
+                        <div class="payment-methods">
+                            <button class="btn btn-ghost btn-small active">Credit/Debit Card</button>
+                            <button class="btn btn-ghost btn-small">Mobile Wallet</button>
+                            <button class="btn btn-ghost btn-small">Cash at Cinema</button>
+                        </div>
+                        <form id="payment-form" class="form-panel">
+                            <label>Cardholder name</label>
+                            <input type="text" id="card-name" class="input-field" required placeholder="Enter name" />
+                            <label>Card number</label>
+                            <input type="text" id="card-number" class="input-field" required placeholder="1234 5678 9012 3456" maxlength="19" />
+                            <div class="split-inputs">
+                                <div>
+                                    <label>Expiry</label>
+                                    <input type="text" id="card-expiry" class="input-field" required placeholder="MM/YY" maxlength="5" />
+                                </div>
+                                <div>
+                                    <label>CVV</label>
+                                    <input type="text" id="card-cvv" class="input-field" required placeholder="123" maxlength="3" />
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Pay now</button>
+                        </form>
+                    </div>
+                </div>
+                <aside class="summary-panel">
+                    <div class="summary-card">
+                        <h3>Booking summary</h3>
+                        <p id="checkout-movie">Movie: Neon Sky</p>
+                        <p id="checkout-cinema">Cinema: Galaxy Cinema Center</p>
+                        <p id="checkout-date">Date: 18 Aug 2026</p>
+                        <p id="checkout-time">Showtime: 8:30 PM</p>
+                        <p id="checkout-seats">Seats: B4, B5</p>
+                        <div class="summary-pricing">
+                            <div><span>Ticket price</span><span id="checkout-price">$12</span></div>
+                            <div><span>Subtotal</span><span id="checkout-subtotal">$24</span></div>
+                            <div><span>Booking fee</span><span id="checkout-fee">$2</span></div>
+                            <div class="summary-total"><span>Total</span><span id="checkout-total">$26</span></div>
+                        </div>
+                    </div>
+                </aside>
+            </section>
+        </main>
+    </div>
+    <div class="toast-container" id="toast-container"></div>
+    <script type="module" src="../js/checkout.js"></script>
+</body>
+</html>

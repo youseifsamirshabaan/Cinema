@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineBook Admin | Dashboard</title>
+    <link rel="stylesheet" href="../../css/main.css" />
+    <link rel="stylesheet" href="../../css/admin.css" />
+</head>
+<body>
+    <div class="page-shell admin-shell">
+        <header class="app-header admin-header">
+            <div class="brand">CineBook Admin</div>
+            <nav class="main-nav admin-nav">
+                <a href="dashboard.html" class="nav-link active">Dashboard</a>
+                <a href="movies.html" class="nav-link">Movies</a>
+                <a href="cinemas.html" class="nav-link">Cinemas</a>
+                <a href="showtimes.html" class="nav-link">Showtimes</a>
+                <a href="bookings.html" class="nav-link">Bookings</a>
+                <a href="users.html" class="nav-link">Users</a>
+            </nav>
+        </header>
+
+        <main class="admin-main">
+            <section class="section-block admin-stats">
+                <div class="stat-card">
+                    <h3>Total Users</h3>
+                    <p>132</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Movies</h3>
+                    <p>18</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Bookings</h3>
+                    <p>256</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Revenue</h3>
+                    <p>$12,400</p>
+                </div>
+            </section>
+            <section class="section-block admin-charts">
+                <div class="chart-card">
+                    <h3>Bookings Today</h3>
+                    <div class="chart-placeholder">Chart</div>
+                </div>
+                <div class="chart-card">
+                    <h3>Occupancy Rate</h3>
+                    <div class="chart-placeholder">Chart</div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script type="module" src="../../js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineBook | Seat Selection</title>
+    <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+    <div class="page-shell">
+        <header class="app-header">
+            <div class="brand">CineBook</div>
+            <nav class="main-nav">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="movies.html" class="nav-link">Movies</a>
+                <a href="cinemas.html" class="nav-link">Cinemas</a>
+                <a href="login.html" class="nav-link">Login</a>
+            </nav>
+            <div class="header-actions">
+                <a href="register.html" class="btn btn-primary">Join</a>
+            </div>
+        </header>
+
+        <main class="seat-selection-page">
+            <section class="section-block">
+                <div class="section-heading">
+                    <div>
+                        <h2>Select your seats</h2>
+                        <p>Choose your preferred seats and review your booking summary.</p>
+                    </div>
+                </div>
+                <div class="seat-map-panel">
+                    <div class="screen-label">SCREEN</div>
+                    <div class="seat-map" id="seat-map"></div>
+                    <div class="seat-legend">
+                        <div><span class="legend-bullet available"></span>Available</div>
+                        <div><span class="legend-bullet selected"></span>Selected</div>
+                        <div><span class="legend-bullet occupied"></span>Occupied</div>
+                        <div><span class="legend-bullet vip"></span>VIP</div>
+                    </div>
+                </div>
+                <aside class="summary-panel">
+                    <div class="summary-card">
+                        <h3>Booking summary</h3>
+                        <p id="summary-movie">Movie: Neon Sky</p>
+                        <p id="summary-cinema">Cinema: Galaxy Cinema Center</p>
+                        <p id="summary-date">Date: 18 Aug 2026</p>
+                        <p id="summary-time">Showtime: 8:30 PM</p>
+                        <p id="summary-seats">Seats: None</p>
+                        <div class="summary-pricing">
+                            <div><span>Ticket price</span><span id="price-ticket">$12</span></div>
+                            <div><span>Subtotal</span><span id="subtotal">$0</span></div>
+                            <div><span>Booking fee</span><span id="booking-fee">$2</span></div>
+                            <div class="summary-total"><span>Total</span><span id="total-price">$2</span></div>
+                        </div>
+                        <button class="btn btn-primary" id="checkout-button">Proceed to checkout</button>
+                    </div>
+                </aside>
+            </section>
+        </main>
+    </div>
+    <div class="toast-container" id="toast-container"></div>
+    <script type="module" src="../js/seats.js"></script>
+</body>
+</html>

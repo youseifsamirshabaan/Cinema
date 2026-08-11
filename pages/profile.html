@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineBook | Profile</title>
+    <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+    <div class="page-shell">
+        <header class="app-header">
+            <div class="brand">CineBook</div>
+            <nav class="main-nav">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="movies.html" class="nav-link">Movies</a>
+                <a href="cinemas.html" class="nav-link">Cinemas</a>
+                <a href="login.html" class="nav-link">Login</a>
+            </nav>
+            <div class="header-actions">
+                <a href="register.html" class="btn btn-primary">Join</a>
+            </div>
+        </header>
+
+        <main class="profile-page">
+            <section class="section-block profile-layout">
+                <div class="profile-card">
+                    <div class="profile-avatar placeholder-avatar"></div>
+                    <h2 id="profile-name">CineBook User</h2>
+                    <p id="profile-email">user@cinebook.com</p>
+                    <div class="profile-details">
+                        <p><strong>Phone:</strong> <span id="profile-phone">+1 555 0100</span></p>
+                        <p><strong>Date of birth:</strong> <span id="profile-dob">17 May 1994</span></p>
+                        <p><strong>Favorite genres:</strong> <span id="profile-genres">Action, Sci-Fi</span></p>
+                    </div>
+                </div>
+                <div class="profile-form-card">
+                    <h2>Edit profile</h2>
+                    <form id="profile-form" class="form-panel">
+                        <label>Full name</label>
+                        <input type="text" id="profile-name-input" class="input-field" />
+                        <label>Phone</label>
+                        <input type="tel" id="profile-phone-input" class="input-field" />
+                        <label>Date of birth</label>
+                        <input type="date" id="profile-dob-input" class="input-field" />
+                        <label>Favorite genres</label>
+                        <input type="text" id="profile-genres-input" class="input-field" placeholder="Action, Drama, Sci-Fi" />
+                        <button type="submit" class="btn btn-primary">Save profile</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+    </div>
+    <div class="toast-container" id="toast-container"></div>
+    <script type="module" src="../js/profile.js"></script>
+</body>
+</html>

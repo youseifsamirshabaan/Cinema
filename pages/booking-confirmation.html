@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineBook | Booking Confirmation</title>
+    <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+    <div class="page-shell">
+        <header class="app-header">
+            <div class="brand">CineBook</div>
+            <nav class="main-nav">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="movies.html" class="nav-link">Movies</a>
+                <a href="cinemas.html" class="nav-link">Cinemas</a>
+                <a href="login.html" class="nav-link">Login</a>
+            </nav>
+            <div class="header-actions">
+                <a href="register.html" class="btn btn-primary">Join</a>
+            </div>
+        </header>
+
+        <main class="confirmation-page">
+            <section class="section-block confirmation-card">
+                <div class="confirmation-title">
+                    <h1>Booking confirmed</h1>
+                    <p>Your ticket is ready. Present this digital ticket at the cinema entrance.</p>
+                </div>
+                <div class="ticket-card">
+                    <div class="ticket-header">
+                        <span>CINEBOOK</span>
+                        <span>Booking ID: CB-82941</span>
+                    </div>
+                    <div class="ticket-body">
+                        <div>
+                            <h2>Neon Sky: Afterglow</h2>
+                            <p>Cinema: Galaxy Cinema Center</p>
+                            <p>Screen: Hall 4</p>
+                            <p>Date: 18 Aug 2026</p>
+                            <p>Time: 08:30 PM</p>
+                            <p>Seats: B4, B5</p>
+                        </div>
+                        <div class="ticket-qr">QR CODE</div>
+                    </div>
+                </div>
+                <div class="confirmation-actions">
+                    <button class="btn btn-secondary">Print Ticket</button>
+                    <button class="btn btn-primary">Download Ticket</button>
+                    <a href="../index.html" class="btn btn-ghost">Back to Home</a>
+                </div>
+            </section>
+        </main>
+    </div>
+    <div class="toast-container" id="toast-container"></div>
+    <script type="module" src="../js/booking.js"></script>
+</body>
+</html>
